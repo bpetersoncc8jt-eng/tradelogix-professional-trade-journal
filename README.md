@@ -1,0 +1,1 @@
+# tradelogix-professional-trade-journal
